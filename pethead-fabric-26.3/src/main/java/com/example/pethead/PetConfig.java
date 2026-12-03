@@ -9,16 +9,15 @@ import java.io.Writer;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-/** Ajustes guardados en config/pethead.json. Puedes editarlo a mano. */
 public class PetConfig {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final Path FILE = FabricLoader.getInstance().getConfigDir().resolve("pethead.json");
     private static PetConfig instance;
 
     public boolean enabled = true;
-    public String creature = "FOX";   // FOX, WOLF o CHICKEN
-    public float scale = 1.0f;        // 0.5 = mitad de tamaño, 1.5 = más grande
-    public float jumpReaction = 1.0f; // 0 = sin reacción al salto
+    public String creature = "FOX";
+    public float scale = 1.0f;
+    public float jumpReaction = 1.0f;
 
     public static PetConfig get() {
         if (instance == null) load();
