@@ -1,0 +1,9 @@
+{
+  "key.pethead.toggle": "Show/hide pet",
+  "key.pethead.cycle": "Change pet",
+  "pethead.msg.on": "Pet enabled",
+  "pethead.msg.off": "Pet disabled",
+  "pethead.creature.fox": "Fox",
+  "pethead.creature.wolf": "Wolf",
+  "pethead.creature.chicken": "Chicken"
+}

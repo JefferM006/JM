@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "pethead",
+  "version": "1.0.0",
+  "name": "Pet Head",
+  "description": "Un animalito sobre tu cabeza que reacciona cuando saltas.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.pethead.PetHeadClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

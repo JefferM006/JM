@@ -1,0 +1,9 @@
+{
+  "key.pethead.toggle": "Mostrar/ocultar mascota",
+  "key.pethead.cycle": "Cambiar de mascota",
+  "pethead.msg.on": "Mascota activada",
+  "pethead.msg.off": "Mascota desactivada",
+  "pethead.creature.fox": "Zorrito",
+  "pethead.creature.wolf": "Lobito",
+  "pethead.creature.chicken": "Pollito"
+}
