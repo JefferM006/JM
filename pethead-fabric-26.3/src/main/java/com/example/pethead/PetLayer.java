@@ -11,7 +11,6 @@ import net.minecraft.client.renderer.entity.state.AvatarRenderState;
 import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 
-/** Dibuja la mascota sobre la cabeza del jugador, después del casco, para que quede encima. */
 public class PetLayer extends RenderLayer<AvatarRenderState, PlayerModel> {
     private final PetModel[] models;
 
@@ -30,7 +29,7 @@ public class PetLayer extends RenderLayer<AvatarRenderState, PlayerModel> {
         PetConfig cfg = PetConfig.get();
         Minecraft mc = Minecraft.getInstance();
         if (!cfg.enabled || state.isInvisible || mc.player == null) return;
-        if (state.id != mc.player.getId()) return; // solo tu personaje
+        if (state.id != mc.player.getId()) return;
 
         PetCreature creature = cfg.creature();
         PetAnimator.INSTANCE.update(mc.player, cfg.jumpReaction);
@@ -38,7 +37,7 @@ public class PetLayer extends RenderLayer<AvatarRenderState, PlayerModel> {
         poseStack.pushPose();
         getParentModel().head.translateAndRotate(poseStack);
         float lift = PetAnimator.INSTANCE.lift * cfg.scale;
-        poseStack.translate(0f, (-8.6f * 1f - lift) / 16f, 0f); // encima del casco + salto
+        poseStack.translate(0f, (-8.6f - lift) / 16f, 0f);
         poseStack.scale(cfg.scale, cfg.scale, cfg.scale);
         collector.submitModel(models[creature.ordinal()], state, poseStack,
                 RenderTypes.entityCutoutNoCull(creature.texture),
