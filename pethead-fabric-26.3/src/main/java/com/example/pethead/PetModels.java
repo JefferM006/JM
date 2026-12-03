@@ -6,10 +6,6 @@ import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.model.geom.builders.MeshDefinition;
 import net.minecraft.client.model.geom.builders.PartDefinition;
 
-/**
- * Modelos de los animalitos. Origen (0,0,0) = encima del casco; Y negativo = hacia arriba;
- * Z negativo = hacia adelante. Cada modelo tiene: body, head, ear_l, ear_r, tail.
- */
 final class PetModels {
     private PetModels() {}
 
