@@ -13,7 +13,7 @@ public enum PetCreature {
 
     public final Identifier texture;
     public final ModelLayerLocation layer;
-    public final boolean hasWings; // el pollito aletea en vez de mover orejas
+    public final boolean hasWings;
     public final String langKey;
     private final Supplier<LayerDefinition> definition;
 
